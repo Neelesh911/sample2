@@ -1,50 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CSS Box Model</title>
     <style>
-        
-            
-        
-        .block {
-            display: block;
-            background-color: rgb(127, 174, 255);
-            padding: 15px;
-            margin: 10px;
+        .box1 {
+            width: 200px;
+            padding: 20px;
+            border: 5px solid darkorange;
+            margin: 20px;
+            background-color: lightyellow;
         }
-        .inline {
-            display: inline;
-            background-color: rgb(127, 255, 153);
-            padding: 10px;
-            margin: 15px;
-        }
-        .inline-block{
-            display:inline-block;
-            
-            background-color: blueviolet;
-            border: 5px solid grey;
-            width: 100px;
-            padding: 12px;
-            margin: 7px;
+
+
+        .box2 {
+            width: 200px;
+            padding: 20px;
+            border: 5px solid darkblue;
+            margin: 20px;
+            background-color: lightblue;
+            box-sizing: border-box;
         }
     </style>
 </head>
 <body>
-    <h2>Student Names - Block</h2>
-    <div class="block">
-        Aman Sharma </div>
-     <div class="block">   Priya Verma
+    <h2>Default Box Model</h2>
+    <div class="box1">
+        Content-box: Total width is 250px.
     </div>
-    <h2>Available Courses - Inline</h2>
-    <Span class="inline">
-        Python</Span>
-        <span class="inline">HTML</span> 
-        <span class="inline">CSS</span> 
-    </Span>
-    <div class="inline-block">Student1 </div>
-    <div class="inline-block">Student2</div>
-    <div class="inline-block">Student3</div>
+
+
+    <h2>Border-box Model</h2>
+    <div class="box2">
+        Border-box: Total width is 200px.
+    </div>
 </body>
 </html>
