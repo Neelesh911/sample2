@@ -1,0 +1,24 @@
+ body{
+    color: blueviolet;
+ }
+ h1{
+    color: red;
+ }
+ p {
+    background-color: black;
+ }
+  tr{
+    color: white;
+  }
+  th{
+    color: white;
+  }
+  td{
+    color: white;
+  }
+  ul{
+    color: cyan;
+  }
+  li{
+    color: cyan;
+  }
